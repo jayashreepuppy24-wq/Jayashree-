@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>jayashree Portfolio</title>
+
+  <style>
+
+    * {
+
+      margin: 0;
+
+      padding: 0;
+
+      box-sizing: border-box;
+
+      font-family: Arial, sans-serif;
+
+    }
+
+    body {
+
+      line-height: 1.6;
+
+      background-color: #f9f9f9;
+
+      color: #333;
+
+    }
+
+    /* Navbar */
+
+    nav {
+
+      display: flex;
+
+      justify-content: space-between;
+
+      align-items: center;
+
+      background: #007bff;
+
+      padding: 15px 10%;
+
+    }
+
+    nav h2 {
+
+      color: white;
+
+    }
+
+    nav ul {
+
+      list-style: none;
+
+      display: flex;
+
+    }
+
+    nav ul li {
+
+      margin-left: 20px;
+
+    }
+
+    nav ul li a {
+
+      color: white;
+
+      text-decoration: none;
+
+      font-weight: bold;
+
+    }
+
+    nav ul li a:hover {
+
+      text-decoration: underline;
+
+    }
+
+    /* Hero Section */
+
+    .hero {
+
+      text-align: center;
+
+      background: #007bff;
+
+      color: white;
+
+      padding: 80px 20px;
+
+    }
+
+    .hero h1 {
+
+      font-size: 2.5rem;
+
+    }
+
+    .hero p {
+
+      margin: 10px 0;
+
+      font-size: 1.2rem;
+
+    }
+
+    .hero button {
+
+      padding: 10px 20px;
+
+      background: white;
+
+      color: #007bff;
+
+      border: none;
+
+      border-radius: 5px;
+
+      font-size: 1rem;
+
+      cursor: pointer;
+
+    }
+
+    .hero button:hover {
+
+      background: #f1f1f1;
+
+    }
+
+    /* About Section */
+
+    .about {
+
+      text-align: center;
+
+      padding: 50px 20px;
+
+      background: #fff;
+
+    }
+
+    .about h2 {
+
+      margin-bottom: 20px;
+
+      color: #007bff;
+
+    }
+
+    .about p {
+
+      max-width: 600px;
+
+      margin: 0 auto;
+
+    }
+
+    /* Projects Section */
+
+    .projects {
+
+      text-align: center;
+
+      padding: 50px 20px;
+
+    }
+
+    .projects h2 {
+
+      margin-bottom: 20px;
+
+      color: #007bff;
+
+    }
+
+    .project-list {
+
+      display: flex;
+
+      justify-content: center;
+
+      gap: 20px;
+
+      flex-wrap: wrap;
+
+    }
+
+    .project {
+
+      background: #fff;
+
+      padding: 20px;
+
+      width: 200px;
+
+      border-radius: 10px;
+
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+
+    }
+
+    /* Contact Section */
+
+    .contact {
+
+      padding: 50px 20px;
+
+      text-align: center;
+
+      background: #fff;
+
+    }
+
+    .contact h2 {
+
+      margin-bottom: 20px;
+
+      color: #007bff;
+
+    }
+
+    .contact form {
+
+      max-width: 400px;
+
+      margin: 0 auto;
+
+      display: flex;
+
+      flex-direction: column;
+
+    }
+
+    .contact input, .contact textarea {
+
+      margin: 10px 0;
+
+      padding: 10px;
+
+      border: 1px solid #ccc;
+
+      border-radius: 5px;
+
+    }
+
+    .contact button {
+
+      padding: 10px;
+
+      background: #007bff;
+
+      color: white;
+
+      border: none;
+
+      border-radius: 5px;
+
+      cursor: pointer;
+
+    }
+
+    .contact button:hover {
+
+      background: #0056b3;
+
+    }
+
+    /* Footer */
+
+    footer {
+
+      text-align: center;
+
+      background: #007bff;
+
+      color: white;
+
+      padding: 15px;
+
+      margin-top: 20px;
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <!-- Navbar -->
+
+  <nav>
+
+    <h2>jayashree Portfolio</h2>
+
+    <ul>
+
+      <li><a href="#home">Home</a></li>
+
+      <li><a href="#about">About</a></li>
+
+      <li><a href="#projects">Projects</a></li>
+
+      <li><a href="#contact">Contact</a></li>
+
+    </ul>
+
+  </nav>
+
+  <!-- Hero Section -->
+
+  <section id="home" class="hero">
+
+    <h1>Hello, I'm jayashree</h1>
+
+    <p>A passionate student learning web development 🚀</p>
+
+    <button>View My Work</button>
+
+  </section>
+
+  <!-- About Section -->
+
+  <section id="about" class="about">
+
+    <h2>About Me</h2>
+
+    <p>This is where your profile photo and description would go.  
+
+      You can add details about your education, skills, and goals here.</p>
+
+  </section>
+
+  <!-- Projects Section -->
+
+  <section id="projects" class="projects">
+
+    <h2>Projects</h2>
+
+    <div class="project-list">
+
+      <div class="project">Project 1</div>
+
+      <div class="project">Project 2</div>
+
+      <div class="project">Project 3</div>
+
+    </div>
+
+  </section>
+
+  <!-- Contact Section -->
+
+  <section id="contact" class="contact">
+
+    <h2>Contact Me</h2>
+
+    <form>
+
+      <input type="text" placeholder="Your Name" required>
+
+      <input type="email" placeholder="Your Email" required>
+
+      <textarea rows="5" placeholder="Your Message" required></textarea>
+
+      <button type="submit">Send Message</button>
+
+    </form>
+
+  </section>
+
+  <!-- Footer -->
+
+  <footer>
+
+    <p>© 2025 jayashree. All rights reserved.</p>
+
+  </footer>
+
+</body>
+
+</html>
